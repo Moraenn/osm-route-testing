@@ -1,0 +1,42 @@
+[
+  {
+    "timeUtc": "2026-12-17T05:27:39.708Z",
+    "method": "GET",
+    "url": "https://routing.openstreetmap.de/routed-car/route/v1/driving/37.61,90.000001;37.63,55.76?overview=false&geometries=polyline&steps=true",
+    "httpStatus": 400,
+    "body": {
+      "code": "InvalidValue",
+      "message": "Invalid coordinate value."
+    }
+  },
+  {
+    "timeUtc": "2026-12-17T05:27:43.977Z",
+    "method": "GET",
+    "url": "https://routing.openstreetmap.de/routed-car/route/v1/driving/37.61,-90.000001;37.63,55.76?overview=false&geometries=polyline&steps=true",
+    "httpStatus": 400,
+    "body": {
+      "code": "InvalidValue",
+      "message": "Invalid coordinate value."
+    }
+  },
+  {
+    "timeUtc": "2026-12-17T05:27:47.335Z",
+    "method": "GET",
+    "url": "https://routing.openstreetmap.de/routed-car/route/v1/driving/180.000001,55.75;37.63,55.76?overview=false&geometries=polyline&steps=true",
+    "httpStatus": 400,
+    "body": {
+      "code": "InvalidValue",
+      "message": "Invalid coordinate value."
+    }
+  },
+  {
+    "timeUtc": "2026-12-17T05:27:51.340Z",
+    "method": "GET",
+    "url": "https://routing.openstreetmap.de/routed-car/route/v1/driving/-180.000001,55.75;37.63,55.76?overview=false&geometries=polyline&steps=true",
+    "httpStatus": 400,
+    "body": {
+      "code": "InvalidValue",
+      "message": "Invalid coordinate value."
+    }
+  }
+]

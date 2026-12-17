@@ -1,0 +1,36 @@
+[
+  {
+    "file": "AB.geojson",
+    "request": "https://routing.openstreetmap.de/routed-car/route/v1/driving/37.61,55.75;37.63,55.76?overview=false&geometries=polyline&steps=true",
+    "geometry": "LineString",
+    "geoPoints": 155,
+    "osrmPoints": 155,
+    "equal": true,
+    "sameWithoutConsecutiveDuplicates": true,
+    "first": [
+      37.61001,
+      55.74992
+    ],
+    "last": [
+      37.63001,
+      55.75999
+    ]
+  },
+  {
+    "file": "AC.geojson",
+    "request": "https://routing.openstreetmap.de/routed-car/route/v1/driving/37.61,55.75;37.62,55.77?overview=false&geometries=polyline&steps=true&hints=JB_ohSUf6IUhAAAAFQAAAJYAAADHAAAAU0vdQDjsikCVBvtB_EomQhAAAAALAAAATAAAAGQAAADeKgEAFuI9AiCtUgMQ4j0CcK1SAwgAfwUAAAAA%3BbdgzgP___38nAAAAKwAAAAoAAABBAAAA4QIwQq6dVEA6tzBBWomQQicAAAArAAAACgAAAEEAAADeKgEANjA-AnTUUgMwMD4CgNRSAwIA7w8AAAAA",
+    "geometry": "LineString",
+    "geoPoints": 173,
+    "osrmPoints": 173,
+    "equal": true,
+    "sameWithoutConsecutiveDuplicates": true,
+    "first": [
+      37.61001,
+      55.74992
+    ],
+    "last": [
+      37.61994,
+      55.77
+    ]
+  }
+]
