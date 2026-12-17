@@ -1,6 +1,9 @@
 # Тестирование маршрутов OpenStreetMap
 
-[Открыть форму маршрутов](https://www.openstreetmap.org/directions?locale=ru) · [Инцидент INC-01](incidents/INC-01.md) · [Ответы OSRM](incident-request.json)
+[Открыть форму маршрутов](https://www.openstreetmap.org/directions?locale=ru) · [Ответы OSRM](incident-request.json)
+
+**Карточки в GitHub Issues**  
+[Пользовательская история F1](https://github.com/Moraenn/osm-route-testing/issues/1) · [Тест-кейс TC-01](https://github.com/Moraenn/osm-route-testing/issues/2) · [Инцидент INC-01](https://github.com/Moraenn/osm-route-testing/issues/3)
 
 17 декабря 2026 года проверены девять функциональных требований. Пройдены 24 из 25 тест-кейсов и 45 из 46 пунктов чек-листа. В TC-09 и CL-06 зафиксирован один инцидент. При недопустимой широте или долготе форма отправляет запрос и сообщает об отсутствии пути.
 
